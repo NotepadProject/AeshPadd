@@ -1,4 +1,4 @@
-# SereneNotepad — Futuristic Laravel Notepad App
+# SereneNotepad - Futuristic Laravel Notepad App
 
 A premium, elegant note-taking application built with **Laravel 12 + Blade + TailwindCSS**.  
 Inspired by Notion, Craft, Reflect, and Apple-style interfaces.
